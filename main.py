@@ -6,6 +6,15 @@ filled shapes, thick stroked curves and wavy "fluff" blobs on a 2048x2048
 canvas, box-downsampled to 1024x1024 for anti-aliasing, and written as a
 PNG encoded by hand (zlib + struct). No assets, no network, no fonts --
 even the speech-bubble lettering is stroked from a tiny vector alphabet.
+
+Scene composition, back to front: warm dotted wall and floorboards with a
+rug set the room; the teal sofa and its rust cushions form the stage; a
+pale burst behind the dog sells the moment of explosion; white fluff
+blobs and drifting feathers fill the midground and foreground; and the
+golden retriever sits centre-frame on the wreckage, one paw raised in
+denial, under a speech bubble that delivers the punchline. Drawing in
+that painter's order means each layer cleanly occludes the one behind
+it, so no masking pass is needed.
 """
 import math
 import os
